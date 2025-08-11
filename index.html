@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGIN PAGE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>login</h2>
+    <form id="loginForm">
+<div class="form-group">
+    <label for="name">Name:</label>
+    <input type="text"id="name"
+    name="name"required>
+</div>
+<div class="form-group">
+    <label for="password">Password:</label>
+    <input type="password"id="password"name="password"required>
+</div>
+<button type="submit" onclick="Submitform()">Submit</button>
+    </form>
+    </div>  
+</body>
+<script>
+
+      function Submitform(){
+        const name =document.getElementById("name").value;
+        const password =document.getElementById("password").value;
+        let user = "mudi";
+        let user_pass = "mudi123";
+
+        if(name===user && password===user_pass){
+            alert("login successiful")
+        }else{
+            alert("invalid")
+        }
+
+      }
+        
+</script>
+</html>
